@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@vue/ui": "^0.5.2",
-    "vue": "^2.5.16",
+    "vue": "^3.0.0",
     "vue-router": "^3.0.1"
   },
   "devDependencies": {
